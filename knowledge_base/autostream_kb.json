@@ -1,0 +1,47 @@
+{
+  "company": "AutoStream",
+  "description": "A SaaS product that provides automated video editing tools for content creators.",
+  "plans": [
+    {
+      "name": "Basic Plan",
+      "price": "$29/month",
+      "features": [
+        "10 videos per month",
+        "720p resolution",
+        "Basic editing tools",
+        "Email support"
+      ]
+    },
+    {
+      "name": "Pro Plan",
+      "price": "$79/month",
+      "features": [
+        "Unlimited videos",
+        "4K resolution",
+        "AI captions",
+        "Advanced editing tools",
+        "24/7 support"
+      ]
+    }
+  ],
+  "policies": [
+    "No refunds after 7 days of purchase.",
+    "24/7 support is available only on the Pro plan.",
+    "Basic plan users can upgrade to Pro at any time.",
+    "Billing is monthly and can be cancelled anytime."
+  ],
+  "faqs": [
+    {
+      "question": "What platforms does AutoStream support?",
+      "answer": "AutoStream supports exports for YouTube, Instagram, TikTok, and other major platforms."
+    },
+    {
+      "question": "Can I try before buying?",
+      "answer": "Yes, AutoStream offers a 7-day free trial on the Pro plan."
+    },
+    {
+      "question": "What video formats are supported?",
+      "answer": "AutoStream supports MP4, MOV, AVI, and MKV input formats."
+    }
+  ]
+}
