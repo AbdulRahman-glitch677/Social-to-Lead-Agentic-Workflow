@@ -1,5 +1,5 @@
-# AutoStream AI Agent
-**ServiceHive / Inflx Internship Assignment**
+# Inflx AI Agent
+**Social-to-Lead Agentic Workflow Assignment**
 
 
 
@@ -14,7 +14,7 @@ Built with LangGraph, LangChain, and LLaMA 3.3 70B via Groq.
 ## Project Structure
 
 
-autostream-agent/
+Inflx-agent/
 ├── knowledge_base/
 │   └── autostream_kb.json     # Product knowledge base (pricing, policies, FAQs)
 ├── agent.py                   # Core agent logic (RAG, intent detection, lead capture)
