@@ -5,7 +5,7 @@
 
 ## What This Is
 
-A conversational AI sales agent for AutoStream, a fictional SaaS platform for automated video editing tools. The agent handles product and pricing questions, detects when a user is ready to sign up, and collects their details to trigger a lead capture.
+A conversational AI sales agent for a fictional SaaS platform for automated video editing tools. The agent handles product and pricing questions, detects when a user is ready to sign up, and collects their details to trigger a lead capture.
 
 Built with LangGraph, LangChain, and LLaMA 3.3 70B via Groq.
 
@@ -33,8 +33,8 @@ Inflx-agent/
 ### 1. Clone the repo
 
 
-git clone https://github.com/YOUR_USERNAME/autostream-agent.git
-cd autostream-agent
+git clone https://github.com/YOUR_USERNAME/Social-to-Lead-Agentic-Workflow.git
+cd Inflx-agent
 
 
 ### 2. Create a virtual environment
@@ -81,7 +81,7 @@ I used LangGraph over AutoGen because this is a single-agent, linear workflow �
 
 State is managed through a typed `AgentState` dictionary that persists across conversation turns. It tracks intent (`casual`, `product_inquiry`, `high_intent`), the three lead fields (name, email, platform), and a `lead_captured` boolean to make sure the mock tool only fires once. LangGraph merges the updated state after each node, so nothing is lost between messages.
 
-RAG is done by loading `autostream_kb.json` at startup and injecting the full content into the system prompt. For a small, static knowledge base like this, that's enough. In production I'd replace this with FAISS or ChromaDB — embed the docs, store vectors, retrieve by similarity at runtime.
+RAG is done by loading `servicehive_kb.json` at startup and injecting the full content into the system prompt. For a small, static knowledge base like this, that's enough. In production I'd replace this with FAISS or ChromaDB — embed the docs, store vectors, retrieve by similarity at runtime.
 
 Intent detection combines keyword matching on the user's message with LLM reasoning guided by the system prompt. The lead capture tool only triggers after all three fields are confirmed. If something's missing, the agent keeps asking before calling `mock_lead_capture()`.
 
