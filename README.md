@@ -41,7 +41,9 @@ cd Inflx-agent
 
 
 python -m venv venv
+# Activate it
 venv\Scripts\activate        # Windows
+# OR
 source venv/bin/activate     # Mac/Linux
 
 
